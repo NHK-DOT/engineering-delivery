@@ -1,0 +1,4 @@
+interface:
+  display_name: "六阶段工程交付"
+  short_description: "从需求采访、多智能体交叉评审到性能实测、自动化测试和回滚验证"
+  default_prompt: "用 $engineering-delivery 带我从需求确认开始，按六个阶段完成实现、多智能体评审和上线前验证。"
